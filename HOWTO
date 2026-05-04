@@ -1,0 +1,12 @@
+
+# start/stop
+
+./scripts/start-local-server.sh
+./scripts/stop-local-server.sh
+
+# override port
+PORT=4174 ./scripts/start-local-server.sh
+PORT=4174 ./scripts/stop-local-server.sh
+
+
+

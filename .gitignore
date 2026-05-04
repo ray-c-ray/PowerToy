@@ -1,0 +1,6 @@
+# Local runtime state
+.powertoy-server-*.log
+.powertoy-server-*.pid
+
+# OS/editor noise
+.DS_Store
